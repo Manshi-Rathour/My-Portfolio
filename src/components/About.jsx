@@ -94,7 +94,7 @@ const About = () => {
 
         <div className="resume-link">
           <a
-            href="https://drive.google.com/file/d/1EgycdKLid_a7Yt9ikSma4ZnR6u7hBUsc/view?usp=sharing"
+            href="https://drive.google.com/file/d/1PRAI7o253nhNZcArY3LYdRVCHfiKqtwf/view?usp=sharing"
             target="_blank"
             className="resume-button"
             rel="noopener noreferrer"
